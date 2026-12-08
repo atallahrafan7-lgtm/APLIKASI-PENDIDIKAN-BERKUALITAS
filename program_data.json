@@ -1,0 +1,37 @@
+{
+  "title": "Pendidikan Berkualitas",
+  "description": "Tujuan utamanya adalah memastikan semua orang memiliki pendidikan yang inklusif, setara, dan berkualitas.",
+  "examples": [
+    "Sekolah mudah dijangkau",
+    "Guru terlatih dan fasilitas memadai",
+    "Pembelajaran aman dan menyenangkan",
+    "Setiap siswa mendapat kesempatan belajar"
+  ],
+  "questions": [
+    {
+      "question": "Tujuan SDGs 4 membahas tentang...",
+      "options": ["Pendidikan Berkualitas", "Energi Bersih", "Kehidupan Laut", "Industrialisasi"],
+      "answer": 1
+    },
+    {
+      "question": "Pendidikan berkualitas harus bersifat...",
+      "options": ["Inklusif dan merata", "Mahal dan eksklusif", "Terbatas untuk kota", "Tanpa guru"],
+      "answer": 1
+    },
+    {
+      "question": "Contoh tindakan guru untuk menciptakan pendidikan berkualitas adalah...",
+      "options": ["Mengabaikan siswa", "Menggunakan metode pembelajaran aktif", "Tidak memberi tugas", "Membatasi akses buku"],
+      "answer": 2
+    },
+    {
+      "question": "Fasilitas belajar yang layak meliputi...",
+      "options": ["Ruangan gelap", "Jalan rusak", "Buku dan sarana pendukung", "Tidak ada internet"],
+      "answer": 3
+    },
+    {
+      "question": "Keterampilan penting yang perlu dipersiapkan siswa adalah...",
+      "options": ["Berpikir kritis", "Tidak peduli", "Meniru tanpa memahami", "Menghindari teknologi"],
+      "answer": 1
+    }
+  ]
+}
